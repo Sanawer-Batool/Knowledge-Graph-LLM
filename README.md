@@ -52,6 +52,19 @@ Copy-Item outputs\chunks.backup.json outputs\chunks.json
 To show superseding, ask the Intrastat warranty-replacement question, correct
 the arrival code from 22 to 23, then ask again and show the Graph tab.
 
+<img width="959" height="539" alt="Screenshot 2026-12-12 194705" src="https://github.com/user-attachments/assets/8c02a9fb-7201-49c8-b5ff-64d431952815" />
+
+<img width="959" height="539" alt="Screenshot 2026-12-12 194705" src="https://github.com/user-attachments/assets/77c72e18-90d2-47d7-ba30-c655afcb5682" />
+
+<img width="959" height="539" alt="Screenshot 2026-12-12 194917" src="https://github.com/user-attachments/assets/c51336e3-ddc0-4285-bebd-874aac63e533" />
+
+
+<img width="959" height="539" alt="Screenshot 2026-12-12 195015" src="https://github.com/user-attachments/assets/4815abb2-10a0-4e19-91f0-688e91fce71f" />
+
+<img width="959" height="539" alt="Screenshot 2026-12-12 195037" src="https://github.com/user-attachments/assets/60c736cc-f449-44d1-86a9-bd0e2e7e7f72" />
+
+
+
 ## Findings
 
 - In the initial eight-question comparison, full text averaged 1,381 tokens. Graph plus source chunks averaged 490 tokens (about 65% fewer), but scored 3 correct, 3 partial, and 2 wrong versus full text's 7 correct and 1 partial. Graph-only averaged 249 tokens and scored 1 correct, 4 partial, and 3 wrong. Aggregation and extraction-gap questions were weak points.
