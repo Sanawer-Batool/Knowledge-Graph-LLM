@@ -54,7 +54,8 @@ the arrival code from 22 to 23, then ask again and show the Graph tab.
 
 <img width="959" height="539" alt="Screenshot 2026-12-12 194705" src="https://github.com/user-attachments/assets/8c02a9fb-7201-49c8-b5ff-64d431952815" />
 
-<img width="959" height="539" alt="Screenshot 2026-12-12 194705" src="https://github.com/user-attachments/assets/77c72e18-90d2-47d7-ba30-c655afcb5682" />
+<img width="958" height="539" alt="Screenshot 2026-12-12 194910" src="https://github.com/user-attachments/assets/1a70bb53-7b5d-4f09-b9aa-bb8767c37348" />
+
 
 <img width="959" height="539" alt="Screenshot 2026-12-12 194917" src="https://github.com/user-attachments/assets/c51336e3-ddc0-4285-bebd-874aac63e533" />
 
