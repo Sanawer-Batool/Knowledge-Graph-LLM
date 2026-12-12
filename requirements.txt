@@ -1,0 +1,7 @@
+openai
+networkx
+pyvis
+python-dotenv
+tiktoken
+# optional, for embedding-based entity matching later:
+# sentence-transformers
