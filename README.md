@@ -25,7 +25,32 @@ python scripts/build_graph.py   # extract triples from data/sample.txt, save gra
 python scripts/chat.py          # chat with graph-backed memory
 python scripts/compare.py       # full-text vs graph context
 python -m scripts.scale_test   # graph memory vs a flat recent-history window
+streamlit run app.py            # interactive chat, graph, and results demo
 ```
+
+## Streamlit demo
+
+Install dependencies with `pip install -r requirements.txt`, then run
+`streamlit run app.py`. The app has Chat, Graph, and Results tabs. Chat displays
+the answer alongside retrieved entities, graph edges, context tokens, and any
+facts superseded during that turn. Graph highlights superseded edges with
+dashed red lines; Results reads `outputs/comparison.json` and
+`outputs/scale_test.json`.
+
+The chat tab updates `outputs/graph.json` and `outputs/chunks.json`. Back up
+both files before a demo if you want to preserve the original data, and restore
+them afterward:
+
+```powershell
+Copy-Item outputs\graph.json outputs\graph.backup.json
+Copy-Item outputs\chunks.json outputs\chunks.backup.json
+# After the demo:
+Copy-Item outputs\graph.backup.json outputs\graph.json
+Copy-Item outputs\chunks.backup.json outputs\chunks.json
+```
+
+To show superseding, ask the Intrastat warranty-replacement question, correct
+the arrival code from 22 to 23, then ask again and show the Graph tab.
 
 ## Findings
 

@@ -1,6 +1,7 @@
 openai
 networkx
 pyvis
+streamlit
 python-dotenv
 tiktoken
 # optional, for embedding-based entity matching later:
